@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Diamond Fortune Casino</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top-strip">
+      <div class="top-left">
+        <img src="logo.jpg" alt="Diamond Fortune" class="mini-logo" />
+        <div class="top-copy">
+          <strong>Diamond Fortune</strong>
+          <span>GitHub Pages Demo</span>
+        </div>
+      </div>
+      <button class="icon-btn" aria-label="menu">☰</button>
+    </header>
+
+    <main class="viewport">
+      <section class="screen active scrollable" id="screen-home">
+        <div class="hero-card card">
+          <div class="hero-copy">
+            <span class="live-pill">Online Demo</span>
+            <h1>Аккуратный shell, а игры — отдельными окнами</h1>
+            <p>
+              Во вкладке «Игры» все игры лежат карточками.
+              Нажимаешь карточку — открывается отдельное игровое окно.
+              Верхняя закреплённая панель теперь компактная и не режет экран.
+            </p>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat card soft"><span>Theme</span><strong>Black / Silver</strong></div>
+            <div class="stat card soft"><span>Main Game</span><strong>Wheel Plus</strong></div>
+            <div class="stat card soft"><span>Style</span><strong>EZ-inspired</strong></div>
+            <div class="stat card soft"><span>Deploy</span><strong>GitHub Pages</strong></div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="balance-card card">
+            <span>Мой баланс</span>
+            <strong id="balanceHome">1250.00 USDT</strong>
+            <div class="balance-actions">
+              <button class="round-action" type="button">↓</button>
+              <button class="round-action" type="button">↑</button>
+            </div>
+          </div>
+
+          <div class="modes-card card">
+            <button class="mode-pill" type="button" data-open-game="wheelplus">
+              <b>Wheel Plus</b>
+              <small>Новая игра</small>
+            </button>
+            <button class="mode-pill" type="button" data-open-game="slot">
+              <b>Diamond Bonanza</b>
+              <small>Слот</small>
+            </button>
+            <button class="mode-pill" type="button" data-open-game="mines">
+              <b>Mines</b>
+              <small>Soon</small>
+            </button>
+            <button class="mode-pill" type="button" data-open-game="dice">
+              <b>Dice</b>
+              <small>Soon</small>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen scrollable" id="screen-games">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Games</span>
+            <h2>Все игры</h2>
+          </div>
+          <div class="section-note">Выбираешь игру → отдельное окно</div>
+        </div>
+
+        <div class="game-list">
+          <button class="game-tile wheel" type="button" data-open-game="wheelplus">
+            <div class="tile-icon">◔</div>
+            <div class="tile-copy">
+              <strong>Wheel Plus</strong>
+              <span>Колесо с множителями и красивым спином</span>
+            </div>
+            <div class="tile-arrow">›</div>
+          </button>
+
+          <button class="game-tile slot" type="button" data-open-game="slot">
+            <div class="tile-icon">✦</div>
+            <div class="tile-copy">
+              <strong>Diamond Bonanza</strong>
+              <span>Слот временно вынесен в плейсхолдер</span>
+            </div>
+            <div class="tile-arrow">›</div>
+          </button>
+
+          <button class="game-tile mines" type="button" data-open-game="mines">
+            <div class="tile-icon">◈</div>
+            <div class="tile-copy">
+              <strong>Mines</strong>
+              <span>Карточка под следующую сборку</span>
+            </div>
+            <div class="tile-arrow">›</div>
+          </button>
+
+          <button class="game-tile dice" type="button" data-open-game="dice">
+            <div class="tile-icon">◎</div>
+            <div class="tile-copy">
+              <strong>Dice</strong>
+              <span>Карточка под следующую сборку</span>
+            </div>
+            <div class="tile-arrow">›</div>
+          </button>
+        </div>
+      </section>
+
+      <section class="screen scrollable" id="screen-wallet">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Wallet</span>
+            <h2>Кошелёк</h2>
+          </div>
+        </div>
+
+        <div class="wallet-stack">
+          <div class="wallet-card card">
+            <span>Available</span>
+            <strong id="walletBalance">1250.00 USDT</strong>
+          </div>
+          <div class="wallet-card card">
+            <span>Total Played</span>
+            <strong id="walletPlayed">0.00 USDT</strong>
+          </div>
+          <div class="wallet-card card">
+            <span>Total Won</span>
+            <strong id="walletWon">0.00 USDT</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen scrollable" id="screen-profile">
+        <div class="profile-card card">
+          <img src="logo.jpg" alt="Diamond Fortune" class="profile-logo" />
+          <h2>Профиль</h2>
+          <p>
+            Демо-профиль. Дальше сюда можно добавить Telegram ID, аватар,
+            VIP и историю.
+          </p>
+          <div class="tag-row">
+            <span>Black / Silver</span>
+            <span>Games Hub</span>
+            <span>Wheel Plus</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen game-screen" id="screen-game">
+        <div class="game-window card">
+          <div class="game-window-head">
+            <button class="back-btn" id="backToGames" type="button">‹</button>
+
+            <div class="game-window-title">
+              <span id="gameKicker">Game</span>
+              <h2 id="gameTitle">Wheel Plus</h2>
+            </div>
+
+            <button class="info-btn" id="gameInfoBtn" type="button">i</button>
+          </div>
+
+          <div id="gameWheelPlus" class="game-pane active-pane">
+            <div class="wheel-topline">
+              <div class="credit-box">
+                <span>Credit</span>
+                <strong id="wheelBalance">1250.00</strong>
+              </div>
+              <div class="credit-box">
+                <span>Last Win</span>
+                <strong id="wheelLastWin">0.00</strong>
+              </div>
+              <div class="credit-box accent">
+                <span>Top Multi</span>
+                <strong>20x</strong>
+              </div>
+            </div>
+
+            <div class="wheel-stage">
+              <div class="wheel-status">Прокрутка</div>
+              <div class="wheel-pointer"></div>
+
+              <div class="wheel-wrap">
+                <canvas id="wheelCanvas" width="900" height="900"></canvas>
+                <div class="wheel-hub">
+                  <div class="hub-value" id="selectedMulti">x2</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="wheel-bottom">
+              <div class="multi-row" id="multiRow"></div>
+
+              <div class="wheel-controls">
+                <div class="bet-box card soft">
+                  <span>Bet</span>
+                  <div class="bet-step">
+                    <button id="betMinus" type="button">−</button>
+                    <strong id="betValue">1.00</strong>
+                    <button id="betPlus" type="button">+</button>
+                  </div>
+                </div>
+
+                <button class="spin-main" id="wheelSpinBtn" type="button">Spin</button>
+                <button class="mute-btn" type="button">◌</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="gamePlaceholder" class="game-pane">
+            <div class="placeholder-box">
+              <h3 id="placeholderTitle">Скоро</h3>
+              <p id="placeholderText">
+                Этот экран мы дособерём следующей версией.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-btn active" type="button" data-screen="home">
+        <span>⌂</span>
+        <b>Главная</b>
+      </button>
+      <button class="nav-btn" type="button" data-screen="games">
+        <span>▦</span>
+        <b>Игры</b>
+      </button>
+      <button class="nav-btn" type="button" data-screen="wallet">
+        <span>◈</span>
+        <b>Кошелёк</b>
+      </button>
+      <button class="nav-btn" type="button" data-screen="profile">
+        <span>☷</span>
+        <b>Профиль</b>
+      </button>
+    </nav>
+  </div>
+
+  <div class="modal hidden" id="infoModal">
+    <div class="modal-card card">
+      <div class="modal-head">
+        <h3 id="infoTitle">Wheel Plus</h3>
+        <button class="info-btn" id="closeInfo" type="button">×</button>
+      </div>
+      <div id="infoBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
